@@ -1,0 +1,23 @@
+{
+  "amethyst_voice.key.category": "Amethyst Voice Chat",
+  "amethyst_voice.key.push_to_talk": "Push to talk (hold)",
+  "amethyst_voice.key.whisper": "Whisper (hold)",
+  "amethyst_voice.key.mute": "Mute microphone",
+  "amethyst_voice.key.deafen": "Deafen",
+  "amethyst_voice.key.toggle_mode": "Switch push to talk / voice activation",
+  "amethyst_voice.key.open_settings": "Open voice chat settings",
+  "amethyst_voice.setting.enabled": "Voice chat",
+  "amethyst_voice.setting.enabled.tooltip": "Turn voice chat on or off. Off closes your microphone and speakers and tells the server you have voice chat disabled.",
+  "amethyst_voice.setting.activation": "Activation",
+  "amethyst_voice.setting.activation.ptt": "Push to talk",
+  "amethyst_voice.setting.activation.voice": "Voice activation",
+  "amethyst_voice.setting.activation.tooltip": "Push to talk sends your voice while the push-to-talk key is held. Voice activation sends it whenever you are louder than the threshold.",
+  "amethyst_voice.setting.threshold": "Voice activation threshold (dB)",
+  "amethyst_voice.setting.threshold.tooltip": "How loud you must be for voice activation to send your voice. /avc shows your microphone level.",
+  "amethyst_voice.setting.mic_gain": "Microphone volume (%)",
+  "amethyst_voice.setting.mic_gain.tooltip": "Makes your microphone louder or quieter before it is sent.",
+  "amethyst_voice.setting.volume": "Voice volume (%)",
+  "amethyst_voice.setting.volume.tooltip": "How loud other players' voices are.",
+  "amethyst_voice.setting.hud": "Voice indicator",
+  "amethyst_voice.setting.hud.tooltip": "Show your voice state in the bottom left corner and who is talking in the top left."
+}
